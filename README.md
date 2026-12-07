@@ -1,16 +1,19 @@
-## Hi there 👋
+# Valerian · Full-stack software engineer
 
-<!--
-**Valerian001/Valerian001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Open to full-time full-stack engineering roles.**
 
-Here are some ideas to get you started:
+I build web and mobile applications and the APIs behind them. My work spans accounting, commerce, and fintech, including financial reporting, checkout, order fulfillment, and payments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+### Accounting platform
+
+I contributed across the web app and API to bank reconciliation, financial reporting, and payment approvals. For opening balances, I worked on preserving edits in the interface and keeping journal records consistent when users re-imported balances.
+
+### Mobile commerce platform
+
+I worked across the customer app, shopper app, and Django API. My contributions covered checkout and payment verification, automatic order assignment to shoppers, and tools for reconciling refunds.
+
+### Fintech platform
+
+I worked on payroll and loan reporting, virtual accounts, and wallet operations. I contributed to audited wallet credits and the admin workflow for managing them.
